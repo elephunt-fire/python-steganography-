@@ -1,0 +1,13 @@
+Youtube Link :
+https://www.youtube.com/watch?v=0Uo3uo7ZnEQ&list=PLl316cKxhMxtOWHa88kDqm42uWz1aqGfD&index=32
+
+
+INSTALLED tkinter packages as :
+    by searching 'future' and installing it by selecting it manually.
+    Go to File > Settings > Project: [Your Project Name] > Python Interpreter.
+    In Pychram IDE
+
+Packages Installed :
+pip install stegano
+pip install pillow
+
